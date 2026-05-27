@@ -1,0 +1,20 @@
+========================================
+   LIBRARY LOANS REPORT
+   Generated: 2026-05-27 02:38:36
+========================================
+
+--- SUMMARY ---
+Total active loans: 0
+Overdue loans:      0
+Due within 7 days:  0
+
+--- OVERDUE LOANS ---
+  (none)
+
+--- DUE WITHIN 7 DAYS ---
+  (none)
+
+--- TOP BORROWERS (by active loan count) ---
+  (none)
+
+========================================

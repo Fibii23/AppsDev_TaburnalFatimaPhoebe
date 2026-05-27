@@ -1,0 +1,14 @@
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\bin\Debug\net10.0\ManageRecords.exe
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\bin\Debug\net10.0\ManageRecords.deps.json
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\bin\Debug\net10.0\ManageRecords.runtimeconfig.json
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\bin\Debug\net10.0\ManageRecords.dll
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\bin\Debug\net10.0\ManageRecords.pdb
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ManageRecords.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ManageRecords.AssemblyInfoInputs.cache
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ManageRecords.AssemblyInfo.cs
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ManageRecords.csproj.CoreCompileInputs.cache
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ManageRecords.dll
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\refint\ManageRecords.dll
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ManageRecords.pdb
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ManageRecords.genruntimeconfig.cache
+c:\Users\k\OneDrive\Desktop\Phoebe\ManageRecords\ManageRecords\obj\Debug\net10.0\ref\ManageRecords.dll

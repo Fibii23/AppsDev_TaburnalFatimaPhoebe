@@ -1,0 +1,18 @@
+2026-05-27 02:37:51|Read|Application started. Storage initialized.
+2026-05-27 02:38:26|Error|Add validation failed: ISBN must contain 10 or 13 digits (hyphens allowed).; Due date must be on or after the loan date.
+2026-05-27 02:38:36|Read|Loaded 0 record(s) (includeInactive=False).
+2026-05-27 02:38:36|Read|Report saved to reports\library_loans_report_20260527_023836.txt
+2026-05-27 02:43:08|Read|Loaded 0 record(s) (includeInactive=False).
+2026-05-27 02:43:33|Read|View displayed 0 record(s), filter=1
+2026-05-27 02:43:42|Read|Loaded 0 record(s) (includeInactive=False).
+2026-05-27 02:43:43|Read|View displayed 0 record(s), filter=4
+2026-05-27 02:43:55|Read|Loaded 0 record(s) (includeInactive=False).
+2026-05-27 02:44:00|Read|View displayed 0 record(s), filter=3
+2026-05-27 02:47:01|Error|Soft delete failed for 12312
+2026-05-27 02:47:05|Read|Application exit.
+2026-05-27 02:47:39|Read|Application started. Storage initialized.
+2026-05-27 02:48:33|Read|Application started. Storage initialized.
+2026-05-27 02:50:49|Add|RecordId=LOAN-00001, Borrower=joeb, Book=Harry POTER S3
+2026-05-27 02:50:59|Read|Application started. Storage initialized.
+2026-05-27 02:51:02|Read|Loaded 1 record(s) (includeInactive=False).
+2026-05-27 02:51:06|Read|View displayed 1 record(s), filter=1
